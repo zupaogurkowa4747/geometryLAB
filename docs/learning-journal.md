@@ -22,7 +22,7 @@ y zamiast y2
 zakonczenie o 16:21
 
 dzien 2
-data godzina: 15:45
+data godzina: 15:45 30.11
 
 w szkole (rano) stworzylem podstawowe figury za pomoca SVG, musialem przypomniec sobie skladnie sprawdzajac svg-test.html
 +25 minut pracy
@@ -41,3 +41,22 @@ if else i && || (ORAZ, LUB)
 juz to wszystko zrozumialem, ale nie jestem we wszystkim jeszcze dobry
 
 zakonczenie o 16:45
+
+dzien 3 
+data godzina: 15:30 1.12
+
+sam znalazlem blad niezdefiniowania b w if 
+
+czego sie nauczylem:
+zwracania obiektow z funkcji
+automatycznego aktualizowania wynikow przez input w add eventlistener
+roznicy miedzy dodawanie nowej zmiennej a przypisywanie jej wartosci
+
+poczatkowa refaktoryzacja kodu
+
+czego dalej troche nie rozumiem
+jak dwa elementy html uruchamiaja ta sama funkcje 
+zakrse zmiennych wewnatrz if else
+
+
+zakonczenie o 16:30
