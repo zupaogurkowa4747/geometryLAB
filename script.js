@@ -4,7 +4,6 @@ function PoleIObwod(a, b) {
     return { pole, obwod };
      }
 
-
 const polekwadratu = document.getElementById("polekwadratu")
 const inputpole = document.getElementById("akwadrat")
 inputpole.addEventListener("input", function() {
@@ -17,8 +16,6 @@ inputpole.addEventListener("input", function() {
     }
 
 })
-
-
 
 const poleProstokata = document.getElementById("poleProstokata")
 const inputA = document.getElementById("liczbaa")
@@ -38,19 +35,28 @@ function aktualizujProstokat() {
 inputA.addEventListener("input", aktualizujProstokat)
 inputB.addEventListener("input", aktualizujProstokat)
 
-
-function obliczZakupy(cena, ilosc) {
-    const kosztZakupow = cena * ilosc
-    if (kosztZakupow >= 100) {
-        const KosztPoRabacie = kosztZakupow * 0.9
-        return {kosztZakupow, KosztPoRabacie}   
-    } else {
-        return {kosztZakupow, KosztPoRabacie}
-    }
-
+function pokazFigure(wybranaFigura) {
+    wszystkieFigury.forEach(function(figura) {
+        figura.style.display = "none";
+    })
+    wybranaFigura.style.display = "block";
 }
 
-console.log(obliczZakupy(20, 3))
-console.log(obliczZakupy(50, 4))
-console.log(obliczZakupy(25, 4))
-    
+const wszystkiePrzyciski = document.querySelectorAll("button")
+
+
+console.log(wszystkiePrzyciski)
+const kwadratButton = document.getElementById("kwadratbutton")
+const prostokatButton = document.getElementById("prostokatbutton")
+const trojkatButton = document.getElementById("trojkatbutton")
+const trapezButton = document.getElementById("trapezbutton")
+const rownoleglobokButton = document.getElementById("rownoleglobokbutton")
+const rombButton = document.getElementById("rombbutton")
+
+const wszystkieFigury = document.querySelectorAll(".figury > *")
+
+wszystkiePrzyciski.forEach(function(przycisk, index) {
+    przycisk.addEventListener("click", function() {
+        pokazFigure(wszystkieFigury[index])
+    })
+})

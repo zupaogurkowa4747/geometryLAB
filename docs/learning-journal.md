@@ -57,6 +57,35 @@ poczatkowa refaktoryzacja kodu
 czego dalej troche nie rozumiem
 jak dwa elementy html uruchamiaja ta sama funkcje 
 zakrse zmiennych wewnatrz if else
-
+a
 
 zakonczenie o 16:30
+
+dzien 4 
+data godzina: praca w szkole, 02.12
+
++35 minut w szkole, dopracowanie figur w html
+
+dziś brak energii nad dalsza praca nad projektem.
+
+dzien 5
+data godzina: okolo 19:30 05.12
+
+na poczatku nie chcialo mi sie nic robic
+co zroiblem:
+rozpoczalem tworzenie designu strony
+przenioslem style svg do css
+stworzylem mechanizm przelaczania pomiedzy wszystkimi figurami, poczatkowo go nie rozumialem ale teraz juz nawet tak
+zrefaktoryzowalem kod zeby nie byl powtarzalny
+
+czego sie nauczylem:
+w pelni zrozumialaem viewbox
+queryselector i queryselectorall (nie do konca jeszcze)
+zmieniana stylow css za pomoca javascriptu (style.display)
+forEach i jego parametrow - ale nie do konca tez
+
+problemy:
+java script zaczyna byc coraz ciezszy
+glowa paruje
+
+zakonczenie: 21:06
