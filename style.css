@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
 body {
     background-color: #0B1018;
     color: #F1F5F9;
@@ -17,7 +18,7 @@ body {
 
 svg {
     width: 100%;
-    display: block;
+    display: block;   
 }
 
 svg rect, svg polygon {
@@ -34,4 +35,36 @@ svg line {
 svg text {
     fill: #F1F5F9;
     font-size: 15px;
+}
+
+
+button {
+    background-color: #1E293B;
+    color: #F1F5F9;
+    border: 2.5px solid #334155;
+    border-radius: 7px;
+    padding: 8px 50px;
+    font-size: 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: row;
+  justify-content: center; 
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button:hover {
+    background-color: #334155;
+}
+
+h2 {
+    padding: 8px 15px;
+    font-size: 30px;
 }

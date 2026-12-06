@@ -6,14 +6,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <button id="kwadratbutton">Kwadrat</button>
-    <button id="prostokatbutton">Prostokat</button>
-    <button id="trojkatbutton">Trójkąt</button>
-    <button id="trapezbutton">Trapez</button>
-    <button id="rownoleglobokbutton">Równoległobok</button>
-    <button id="rombbutton">Romb</button>
+    <h1>geometryLAB</h1>
+    <div class="button-group">
+        <button id="kwadratbutton">Kwadrat</button>
+        <button id="prostokatbutton">Prostokat</button>
+        <button id="trojkatbutton">Trójkąt</button>
+        <button id="trapezbutton">Trapez</button>
+        <button id="rownoleglobokbutton">Równoległobok</button>
+        <button id="rombbutton">Romb</button>
+    </div>
     <div class="figury">
         <div class="kwadrat">
+            <h2>Kwadrat</h2>
             <svg viewBox="0 75 400 150">
                 <rect x="150" y="100" height="100" width="100"></rect>
                 <line x1="150" y1="100" x2="250" y2="200"></line>
@@ -22,11 +26,15 @@
                 <text x="201" y="148">d</text>
             </svg>
 
+            <h3>Wzór na pole: a<sup>2</sup></h3>
+
+            <label for="akwadrat">Bok kwadratu</label>
             <input type="number" id='akwadrat' value="0">
-            <p id="polekwadratu">Wpisz bok kwadratu, aby poznać jego pole i obwód!</p>
+            <p id="poleKwadrat">Wpisz bok kwadratu, aby poznać jego pole i obwód!</p>
         </div>
 
         <div class="prostokat">
+            <h2>Prostokąt</h2>
             <svg viewBox="0 75 400 150">
                 <rect x="100" y="100" height="100" width="200"></rect>
                 <line x1="100" y1="100" x2="300" y2="200"></line>
@@ -35,21 +43,37 @@
                 <text x="194" y="144">d</text>
             </svg>
 
+            <h3>Wzór na pole: a*b</h3>
+
+            <label for="liczbaa">Bok prostokąta (a)</label>
             <input type="number" id="liczbaa" value="0">
+            <label for="liczbab">Bok prostokata (b)</label>
             <input type="number" id="liczbab" value="0">
-            <p id="poleProstokata">Wpisz boki prostokąta, aby poznać jego pole i obwód!</p>
+            <p id="poleProstokat">Wpisz boki prostokąta, aby poznać pole i obwód prostokąta!</p>
         </div>
 
         <div class="trojkat">
+            <h2>Trójkąt</h2>
             <svg viewBox="0 75 400 150">
                 <polygon points="200,100 100,200 300,200"></polygon>
                 <line x1="200" y1="100" x2="200" y2="200"></line>
                 <text x="196" y="212">a</text>
                 <text x="203" y="155">h</text>
             </svg>
+
+            <h3>Wzór na pole: a*h / 2</h3>
+            
+            <label for="podstawaTrojkat">Podstawa trójkąta (a)</label>
+            <input type="number" id="podstawaTrojkat" value="0">
+            <label for="wysokoscTrojkat">Wysokość trójkąta (h)</label>
+            <input type="number" id="wysokoscTrojkat" value="0">
+            <p id="poleTrojkat">Wpisz wartości, aby poznać pole i obwód trójkąta!</p>
         </div>
 
+
+
         <div class="trapez">
+            <h2>Trapez</h2>
             <svg viewBox="0 75 400 150">
                 <polygon points="100,100 300,100 350,200 50,200"></polygon>
                 <line x1="100" y1="100" x2="100" y2="200"></line>
@@ -57,9 +81,19 @@
                 <text x="195" y="215">b</text>
                 <text x="103" y="150">h</text>
             </svg>
-        </div>
+            |
+            <h3>Wzór na pole: (a+b)*h / 2 </h3>
+            <label for="podstawaTrapez1">Podstawa trapezu (a)</label>
+            <input type="number" id="podstawaTrapez1" value="0">
+            <label for="podstawaTrapez2">Podstawa trapezu (b)</label>
+            <input type="number" id="podstawaTrapez2" value="0">
+            <label for="wysokoscTrapez">Wysokośc trapezu (h)</label>
+            <input type="number" id="wysokoscTrapez" value="0">
+            <p id="poleTrapez">Wpisz wartości, aby poznać pole i obwód trapezu!</p>
+        </div> 
 
         <div class="rownoleglobok">
+            <h2>Równoległobok</h2>
             <svg viewBox="0 75 400 150">
                 <polygon points="50,100, 250,100 350,200 150,200"></polygon>
                 <line x1="250" y1="100" x2="250" y2="200"></line>
@@ -67,9 +101,19 @@
                 <text x="240" y="211">a</text>
                 <text x="253" y="155">h</text>
             </svg>
+
+            <h3>Wzór na pole: a*h</h3>
+            <label for="podstawaRownoleglobok">Podstawa równoległoboku (a)</label>
+            <input type="number" id="podstawaRownoleglobok">
+            <label for="ramieRownoleglobok">Bok równoległoboku (b)</label>
+            <input type="number" id="ramieRownoleglobok">
+            <label for="wysokoscRownoleglobok">Wysokość równoległoboka (h)</label>
+            <input type="number" id="wysokoscRownoleglobok">
+            <p id="poleRownoleglobok">Wpisz wartości, aby poznać pole i obwód równoległoboku!</p>
         </div>
 
         <div class="romb">
+            <h2>Romb</h2>
             <svg viewBox="0 75 400 150">
                 <polygon points="200,100 100,150 200,200 300,150"></polygon>
                 <line x1="200" y1="100" x2="200" y2="200"></line>
@@ -79,6 +123,15 @@
                 <text x="150" y="148">e</text>
                 <text x="202" y="132">f</text>
             </svg>
+
+            <h3>Wzór na pole: e*f/2</h3>
+            <label for="przekatnaRomb1">Przekątna rombu (e)</label>
+            <input type="number" id="przekatnaRomb1" value="0">
+            <label for="przekatnaRomb2">Przekątna rombu (f)</label>
+            <input type="number" id="przekatnaRomb2" value="0">
+            <p id="poleRomb">Wpisz wartości, aby poznać pole i obwód OBWOD NIE XDDDDDDDDDDrombu!</p>
+
+            
         </div>
     </div>
 

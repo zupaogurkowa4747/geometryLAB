@@ -89,3 +89,14 @@ java script zaczyna byc coraz ciezszy
 glowa paruje
 
 zakonczenie: 21:06
+
+dzien 6 
+data godzina: 16:30 06.12
+
+co zrobilem:
+samodzielnie stworzylem 4 kolejne kalkulatory pol (i nie wszystkich obwodow) - jedyna pomoc to odnalezienie jednego bledu
+dodalem tytuly figur oraz ich wzory na pole i obwod
+dodalem opisy inputow
+pobawilem sie style.css i strona wyglada coraz lepiej
+
+zakonczenie: 17:54
