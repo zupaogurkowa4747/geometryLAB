@@ -100,3 +100,11 @@ dodalem opisy inputow
 pobawilem sie style.css i strona wyglada coraz lepiej
 
 zakonczenie: 17:54
+
+dzien 7
+data godzina: 18:23 09.12
+
+co zrobilem:
+dodalem aktywne zakladki
+podenerwoawlem sie
+zakonczenie: 18:49

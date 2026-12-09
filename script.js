@@ -5,12 +5,16 @@ function pokazFigure(wybranaFigura) {
     wybranaFigura.style.display = "block";
 }
 
-const wszystkiePrzyciski = document.querySelectorAll("button")
+const wszystkiePrzyciski = document.querySelectorAll(".button-group button")
 const wszystkieFigury = document.querySelectorAll(".figury > *")
 
 wszystkiePrzyciski.forEach(function(przycisk, index) {
     przycisk.addEventListener("click", function() {
         pokazFigure(wszystkieFigury[index])
+        wszystkiePrzyciski.forEach(function(przycisk) {
+            przycisk.classList.remove("aktywny")
+        })
+        przycisk.classList.add("aktywny")
     })
 })
 
@@ -21,7 +25,7 @@ function PoleIObwod(a, b) {
      }
 
 const poleKwadrat = document.getElementById("poleKwadrat")
-const inputpole = document.getElementById("akwadrat")
+const inputpole = document.getElementById("podstawaKwadrat")
 inputpole.addEventListener("input", function() {
     const a = Number(document.getElementById("akwadrat").value)
         if (a <= 0) {  
@@ -34,8 +38,8 @@ inputpole.addEventListener("input", function() {
 })
 
 const poleProstokat = document.getElementById("poleProstokat")
-const inputA = document.getElementById("liczbaa")
-const inputB = document.getElementById("liczbab")
+const inputA = document.getElementById("podstawaProstokatA")
+const inputB = document.getElementById("podstawaProstokatB")
 function aktualizujProstokat() {
     const a = Number(document.getElementById("liczbaa").value)
     const b = Number(document.getElementById("liczbab").value)
