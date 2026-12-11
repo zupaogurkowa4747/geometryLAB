@@ -6,6 +6,7 @@ function pokazFigure(wybranaFigura) {
 }
 
 const wszystkiePrzyciski = document.querySelectorAll(".button-group button")
+wszystkiePrzyciski[0].classList.add("aktywny")
 const wszystkieFigury = document.querySelectorAll(".figury > *")
 
 wszystkiePrzyciski.forEach(function(przycisk, index) {
@@ -27,7 +28,7 @@ function PoleIObwod(a, b) {
 const poleKwadrat = document.getElementById("poleKwadrat")
 const inputpole = document.getElementById("podstawaKwadrat")
 inputpole.addEventListener("input", function() {
-    const a = Number(document.getElementById("akwadrat").value)
+    const a = Number(document.getElementById("podstawaKwadrat").value)
         if (a <= 0) {  
         poleKwadrat.textContent = "Bok musi być większy niż 0.";
     } else {
@@ -41,8 +42,8 @@ const poleProstokat = document.getElementById("poleProstokat")
 const inputA = document.getElementById("podstawaProstokatA")
 const inputB = document.getElementById("podstawaProstokatB")
 function aktualizujProstokat() {
-    const a = Number(document.getElementById("liczbaa").value)
-    const b = Number(document.getElementById("liczbab").value)
+    const a = Number(document.getElementById("podstawaProstokatA").value)
+    const b = Number(document.getElementById("podstawaProstokatB").value)
     if (a <= 0 || b <=0) {
         poleProstokat.textContent = "Boki muszą być większe niż 0."
     } else {

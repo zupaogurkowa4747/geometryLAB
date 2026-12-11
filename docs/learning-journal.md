@@ -108,3 +108,12 @@ co zrobilem:
 dodalem aktywne zakladki
 podenerwoawlem sie
 zakonczenie: 18:49
+
+dzien 8
+data godzina 19:36 11.12
+
+Co zrobilem:
+dodalem zielony kolor buttona od razu przy otwarciu aplikacji (wczensiej nie dzialalo)
+BARDZO MOCNO poprawilem wyglad label input i ogolnie formularza wpisywania.
+poprawilem ogolny wyglad strony
+zakonczenie: 20:47
