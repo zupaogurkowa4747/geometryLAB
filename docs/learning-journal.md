@@ -117,3 +117,6 @@ dodalem zielony kolor buttona od razu przy otwarciu aplikacji (wczensiej nie dzi
 BARDZO MOCNO poprawilem wyglad label input i ogolnie formularza wpisywania.
 poprawilem ogolny wyglad strony
 zakonczenie: 20:47
+
+dzien 9 
+data godzina: 19:13 17.12
