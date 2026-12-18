@@ -170,3 +170,7 @@ input:focus {
     background-color: #172C35;
     outline: 2px solid #5EEAD4;
 }
+
+.pole, .obwod, .poleobwod {
+    display: none;
+}

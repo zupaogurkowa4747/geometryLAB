@@ -5,13 +5,27 @@ function pokazFigure(wybranaFigura) {
     wybranaFigura.style.display = "block";
 }
 
+function pokazFormularz(wybranyFormularz) {
+    wszystkieFormularze.forEach(function(formularz) {
+        formularz.style.display = "none";
+    })
+    wybranyFormularz.style.display = "block";
+}
+
 const wszystkiePrzyciski = document.querySelectorAll(".button-group button")
 wszystkiePrzyciski[0].classList.add("aktywny")
 const wszystkieFigury = document.querySelectorAll(".figury > *")
 
+let aktualnaFigura = wszystkieFigury[0]
+
+const wszystkieFormularze = document.querySelectorAll(".figury > * > .pole, .figury > * > .obwod, .figury > * > .poleobwod")
+
+const wszystkieButtonyFormularzy = document.querySelectorAll("#buttonPole, #buttonObwod, #buttonObydwa")
+
 wszystkiePrzyciski.forEach(function(przycisk, index) {
     przycisk.addEventListener("click", function() {
         pokazFigure(wszystkieFigury[index])
+        aktualnaFigura = wszystkieFigury[index]
         wszystkiePrzyciski.forEach(function(przycisk) {
             przycisk.classList.remove("aktywny")
         })

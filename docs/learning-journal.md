@@ -119,4 +119,9 @@ poprawilem ogolny wyglad strony
 zakonczenie: 20:47
 
 dzien 9 
-data godzina: 19:13 17.12
+data godzina: 20:07 18.12
+
+
+co zrobilem:
+tak szczerze to nic, probowalem zrobic pole obwod i obydwa jako przyciski ale to mega ciezkie, dziwnie i malo co zrozumialem
+zakonczenie: 21:14
